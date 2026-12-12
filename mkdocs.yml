@@ -1,7 +1,15 @@
 site_name: XWorld Research Log
 site_description: Cross-domain time series shape clustering — does a glacier melting and a turtle breathing share the same numerical signature?
-docs_dir: notebooks
 copyright: <a href="https://www.linkedin.com/in/sekarkrishna/" target="_blank">Krishnamoorthy Sankaran</a> &copy; 2026
+repo_url: https://github.com/sekarkrishna/xworld
+
+# The site is built ONLY from docs/. Notebooks, data and scratch files stay in the
+# repo and are not published. Phase 1 pages are copied in from notebooks/ at build
+# time by scripts/build_docs.py, which also writes the nav into mkdocs.gen.yml.
+# Build:  python scripts/build_docs.py && mkdocs build -f mkdocs.gen.yml
+docs_dir: docs
+exclude_docs: |
+  _generated/
 
 theme:
   name: material
@@ -19,8 +27,8 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
   features:
+    - navigation.tabs
     - navigation.sections
-    - navigation.expand
     - toc.integrate
     - content.code.copy
 
@@ -33,44 +41,6 @@ markdown_extensions:
       anchor_linenums: true
   - attr_list
   - md_in_html
-
-nav:
-  - Home: index.md
-  - Findings: FINDINGS.md
-  - Milestones: MILESTONES.md
-  - Experiments: EXPERIMENTS.md
-  - Decisions: DECISIONS.md
-  - Sessions:
-      - "04 May 2026 (nb52)": summary_04MAY2026_nb52.md
-      - "03 May 2026 (nb51)": summary_03MAY2026_nb51.md
-      - "03 May 2026 (nb50)": summary_03MAY2026_nb50.md
-      - "02 May 2026 (nb49)": summary_02MAY2026_nb49.md
-      - "02 May 2026 (nb48)": summary_02MAY2026_nb48.md
-      - "01 May 2026 (nb47)": summary_01MAY2026_nb47.md
-      - "01 May 2026 (nb46)": summary_01MAY2026_nb46.md
-      - "01 May 2026 (nb44-45)": summary_01MAY2026_nb44_nb45.md
-      - "30 Apr 2026 (nb43)": summary_30APR2026_nb43.md
-      - "30 Apr 2026 (nb42)": summary_30APR2026_nb42.md
-      - "30 Apr 2026 (nb41)": summary_30APR2026_nb41.md
-      - "29 Apr 2026 (nb40)": summary_29APR2026_nb40.md
-      - "29 Apr 2026 (nb39)": summary_29APR2026_nb39.md
-      - "26 Apr 2026 (nb38)": summary_26APR2026_nb38.md
-      - "26 Apr 2026 (nb37)": summary_26APR2026_nb37.md
-      - "26 Apr 2026 (nb36)": summary_26APR2026_nb36.md
-      - "26 Apr 2026 (nb35)": summary_26APR2026_nb35.md
-      - "25 Apr 2026 (nb34)": summary_26APR2026_nb34.md
-      - "25 Apr 2026 (nb33)": summary_26APR2026_nb33.md
-      - "25 Apr 2026 (nb32)": summary_25APR2026_nb32.md
-      - "25 Apr 2026 (nb29-31)": summary_25APR2026_nb29-31.md
-      - "19 Apr 2026 (nb28)": summary_19APR2026_nb28.md
-      - "19 Apr 2026 (nb27)": summary_19APR2026_nb27.md
-      - "19 Apr 2026 (nb26)": summary_19APR2026_nb26.md
-      - "19 Apr 2026 (nb25)": summary_19APR2026_nb25.md
-      - "19 Apr 2026 (nb24)": summary_19APR2026_nb24.md
-      - "19 Apr 2026 (nb22)": summary_19APR2026_nb22.md
-      - "19 Apr 2026 (nb23)": summary_19APR2026_nb23.md
-      - "19 Apr 2026 (theoretical)": summary_19APR2026.md
-      - "30 Mar 2026 (nb20)": summary_30MAR2026_nb20.md
-      - "30 Mar 2026": summary_30MAR2026.md
-      - "28 Mar 2026": summary_28MAR2026.md
-      - "24 Mar 2026": summary_24MAR2026.md
+  - pymdownx.snippets:
+      base_path: [docs/_generated]
+      check_paths: true
