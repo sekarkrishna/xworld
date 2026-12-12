@@ -4,6 +4,14 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 12 December 2026 — nb03
+
+- **A real-series window must hold at least as many samples as the classifier's points**, so the window grid each series covers depends on its sampling rate and on `n`.
+- **A switch point is marked censored** when irregular_osc already holds at the shortest usable window. A censored switch gives only an upper bound, and moves measured from it are lower bounds.
+- **Every vocabulary gets a noise control** (white and red noise through it) before its far field is read, because at 64 points with 2x cycles noise reads seasonal (P2-F15).
+- **τ for a real series is the periodogram peak** in a band around its known cycle, measured before any prediction.
+- **The window grid runs to about 316τ** where a series is long enough (the tide).
+
 ## 12 December 2026 — nb02
 
 - **The class vocabulary can be rebuilt at any resolution `n` and cycle factor `k`.** nb43/nb44's generators are rewritten with `n` points and `k` times the cycles in the four cycle classes. `n = 64, k = 1` reproduces the Phase 1 vocabulary exactly and stays the default.
