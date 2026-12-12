@@ -1,27 +1,55 @@
-name: Deploy Docs
+name: Docs
 
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  deploy:
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install uv
-        uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
 
-      - name: Install dependencies
-        run: uv sync
+      # Only the docs tools, pinned to the versions in uv.lock (no torch/tensorflow).
+      - name: Install docs tools
+        run: pip install mkdocs==1.6.1 mkdocs-material==9.7.6 pymdown-extensions==10.21 pyyaml==6.0.3
 
-      - name: Auto-update sessions nav
-        run: python3 scripts/update_nav.py
+      - name: Build docs sources
+        run: python scripts/build_docs.py
+
+      - name: Check Phase 2 docs
+        run: python scripts/check_docs.py
+
+      - name: Build site (strict)
+        run: mkdocs build --strict -f mkdocs.gen.yml
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install docs tools
+        run: pip install mkdocs==1.6.1 mkdocs-material==9.7.6 pymdown-extensions==10.21 pyyaml==6.0.3
+
+      - name: Build docs sources
+        run: python scripts/build_docs.py
 
       - name: Deploy to GitHub Pages
-        run: uv run mkdocs gh-deploy --force
+        run: mkdocs gh-deploy --force -f mkdocs.gen.yml
