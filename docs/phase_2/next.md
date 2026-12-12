@@ -1,6 +1,8 @@
 # Next question
 
-**nb03 (proposed after nb02, Arc A):** do long real series follow the synthetic paths? Run the nb01 sweep on cached real series with a known τ (sunspots with an 11-year cycle, ENSO, the CO2 seasonal cycle and the tidal gauge's 12.42-hour M2 cycle). Read each through 64 points and through 256 points with 4 times the cycles, and check whether each series' far-field switch is the receptor's limit or its own (P2-F10).
+**nb04 (proposed after nb03, Arc B):** is a real series' far field its own? Read pairs of real series that record the same event through different instruments (sunspot number against the F10.7 radio flux; ONI against SOI; river discharge against gauge height) through the nb01 sweep, with the noise control from P2-F15. If the pairs share their paths and switch points, the path belongs to the event (P2-F14).
+
+**Smaller alternative (Arc A):** fit a noise model to each nb03 series and run it through the same sweep, to test whether the sunspots' declining_osc readings (P2-F13) belong to the sunspots or to any irregular cycle.
 
 ## Carried over from the end of Phase 1
 
