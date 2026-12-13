@@ -4,6 +4,14 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 12 December 2026 — nb04
+
+- **Arc B starts at nb04**, earlier than the charter's planned nb09, because Arc A has settled what it can with the current classifier (P2-F8, P2-F9, P2-F14, P2-F15).
+- **Paired receptors are read at matched windows** (same start and length) and every pair is compared with a time-shuffled baseline, because a shared calendar alone can give high agreement (P2-F19).
+- **Pairs whose receptors move in opposite directions are also scored with one sign flipped** (P2-F20).
+- **A window is used only if at least 95% of its points were recorded in both series**; shorter gaps are filled by linear interpolation.
+- **Pairs come from the data cache only for now.** The download hosts for the planned pairs (F10.7 flux, SOI and ONI, river discharge) are not reachable from this environment.
+
 ## 12 December 2026 — nb03
 
 - **A real-series window must hold at least as many samples as the classifier's points**, so the window grid each series covers depends on its sampling rate and on `n`.

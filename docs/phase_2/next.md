@@ -1,8 +1,8 @@
 # Next question
 
-**nb04 (proposed after nb03, Arc B):** is a real series' far field its own? Read pairs of real series that record the same event through different instruments (sunspot number against the F10.7 radio flux; ONI against SOI; river discharge against gauge height) through the nb01 sweep, with the noise control from P2-F15. If the pairs share their paths and switch points, the path belongs to the event (P2-F14).
+**nb05 (proposed after nb04, Arc B):** does the shape reach the second receptor late, the way thunder follows lightning? For the nb04 pairs with a physical delay (wind then waves, light then room temperature), shift Y against X over a range of lags, find the lag where matched windows agree most, and compare it with the lag of peak cross-correlation and with the time-shuffled baseline (P2-F18).
 
-**Smaller alternative (Arc A):** fit a noise model to each nb03 series and run it through the same sweep, to test whether the sunspots' declining_osc readings (P2-F13) belong to the sunspots or to any irregular cycle.
+**Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) need their download hosts allowed.
 
 ## Carried over from the end of Phase 1
 
