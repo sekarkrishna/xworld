@@ -1,6 +1,6 @@
 # Next question
 
-**nb09 (proposed after nb08, Arc B):** do wind and wave shapes agree once the record is split by regime (P2-F37)? Repeat the matched-window shape comparison of nb04 and nb05 within wind-sea stretches and within swell stretches, against the mismatched-time baseline. Uses cached data.
+**nb10 (proposed after nb09, Arc B):** does the fingerprint-distance test (P2-F41) separate same-event pairs from different-event pairs across nb04's pairs? Matched against re-paired distance, at each pair's expected delay, for Arctic ice extent and volume, the lab pairs (first halves only, before the sensors drifted), and the Arctic against Antarctic control, with re-pairings that keep the calendar. Uses cached data.
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 

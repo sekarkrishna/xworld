@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb09
+
+- **Arc B shape tests use the fingerprint distance between matched windows** (6 features, standardized with the vocabulary's scaler) against windows re-paired at other times, as the main measure. Family agreement stays as a coarse check, because with few windows it cannot separate matched from re-paired (P2-F42).
+- **Shapes are compared at the physically expected delay on raw series**, not after a fitted mapping, because the mapping lifts agreement at matched and mismatched times alike (P2-F44).
+- **Windows taken from one record are spaced at least 24 hours apart**, so one event does not supply many near-identical windows.
+
 ## 13 December 2026 — nb08
 
 - **Sea state is classed by wave age**, g·T/(2π·U) above 1.2 for swell, using the buoy's own wind (about 4 m up) and dominant period.
