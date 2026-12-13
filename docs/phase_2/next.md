@@ -1,8 +1,10 @@
 # Next question
 
-**nb05 (proposed after nb04, Arc B):** does the shape reach the second receptor late, the way thunder follows lightning? For the nb04 pairs with a physical delay (wind then waves, light then room temperature), shift Y against X over a range of lags, find the lag where matched windows agree most, and compare it with the lag of peak cross-correlation and with the time-shuffled baseline (P2-F18).
+**nb06 (proposed after nb05, Arc B):** does the receptor mapping carry across events and places it has never seen? Fit wind → waves on buoy 44025 and test it unchanged on another buoy's year; fit Arctic extent → volume and test a mapping of the same form on Antarctic ice. Needs data not in the cache (another NDBC buoy year, Antarctic volume).
 
-**Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) need their download hosts allowed.
+**Without new data:** a nonlinear mapping for pressure → waves under the same held-out and calendar-keeping rules (P2-F22).
+
+**Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) and the data above need their download hosts allowed.
 
 ## Carried over from the end of Phase 1
 
