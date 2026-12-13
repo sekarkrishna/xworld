@@ -4,6 +4,11 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb07
+
+- **A receptor added to another is tested by its gain in held-out R²**, against the same gain with that receptor at mismatched times. The first receptor keeps its chosen form, delay and spread.
+- **From nb08, an added receptor counts only if its gain also holds with the halves swapped**, because pressure's gain on one split reversed on the other (P2-F32).
+
 ## 13 December 2026 — nb06
 
 - **The mapping form is chosen on the training half only**, by fitting each form on its first three quarters and scoring it on the last quarter. The baseline repeats the whole procedure, form choice included.
