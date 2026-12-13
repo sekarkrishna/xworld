@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb06
+
+- **The mapping form is chosen on the training half only**, by fitting each form on its first three quarters and scoring it on the last quarter. The baseline repeats the whole procedure, form choice included.
+- **The delay of a smoothed mapping is read as d + T**, the centre of the response, not d alone, because delay and spread trade off (P2-F29).
+- **From nb07, a mapping holds only if its held-out R² is above zero as well as above its baseline**, because a baseline far below zero can be beaten by a useless mapping (P2-F31).
+
 ## 13 December 2026 — nb05
 
 - **Arc B tests a mapping between receptors, not identical shapes**, following Krishna's reframing: receptors are equivalent if a simple mapping links them reproducibly. The charter's pass mark is not changed yet.
