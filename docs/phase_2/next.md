@@ -1,8 +1,8 @@
 # Next question
 
-**nb06 (proposed after nb05, Arc B):** does the receptor mapping carry across events and places it has never seen? Fit wind → waves on buoy 44025 and test it unchanged on another buoy's year; fit Arctic extent → volume and test a mapping of the same form on Antarctic ice. Needs data not in the cache (another NDBC buoy year, Antarctic volume).
+**nb07 (proposed after nb06, Arc B):** does a second receptor add anything the first one misses? Fit waves from wind alone and from wind plus the pressure rate (P2-F27), on the same held-out and calendar-keeping rules. If pressure adds to wind on unseen data, the two receptors carry different parts of the event; if not, what pressure sees is already inside wind. Uses cached data.
 
-**Without new data:** a nonlinear mapping for pressure → waves under the same held-out and calendar-keeping rules (P2-F22).
+**Needs new data:** does the mapping carry across places? Fit wind → waves on buoy 44025 and test it unchanged on another buoy's year; fit Arctic extent → volume and test a mapping of the same form on Antarctic ice.
 
 **Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) and the data above need their download hosts allowed.
 
