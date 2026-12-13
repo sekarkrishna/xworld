@@ -1,8 +1,8 @@
 # Next question
 
-**nb08 (proposed after nb07, Arc B):** is the half of the waves that wind and pressure miss (P2-F34) swell from storms elsewhere? Buoy 44025 also records the dominant wave period. Swell arrives with long periods and local wind-sea with short ones. Test whether the wind mapping's misses fall in long-period hours, with the same held-out and mismatched-time rules. Uses cached data.
+**nb09 (proposed after nb08, Arc B):** do wind and wave shapes agree once the record is split by regime (P2-F37)? Repeat the matched-window shape comparison of nb04 and nb05 within wind-sea stretches and within swell stretches, against the mismatched-time baseline. Uses cached data.
 
-**Needs new data:** does the mapping carry across places? Fit wind → waves on buoy 44025 and test it unchanged on another buoy's year; fit Arctic extent → volume and test a mapping of the same form on Antarctic ice.
+**Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 
 **Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) and the data above need their download hosts allowed.
 

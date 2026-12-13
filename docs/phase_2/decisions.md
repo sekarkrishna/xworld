@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb08
+
+- **Sea state is classed by wave age**, g·T/(2π·U) above 1.2 for swell, using the buoy's own wind (about 4 m up) and dominant period.
+- **A flag's mismatched-time baseline must keep the flag's overall share**, because shifting a flag into the other half changes how often it is on (P2-F36). From nb09, flags are shifted within the held-out half only.
+- **Receptor pairs are also read within a sea-state regime**, because the same sensor follows different events in different regimes (P2-F37).
+
 ## 13 December 2026 — nb07
 
 - **A receptor added to another is tested by its gain in held-out R²**, against the same gain with that receptor at mismatched times. The first receptor keeps its chosen form, delay and spread.
