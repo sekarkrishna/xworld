@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb11
+
+- **Event share = 1 − matched / re-paired median fingerprint distance** is the measure of how much of a shape belongs to the event (P2-F49).
+- **Every event-share run includes an independent noise pair** with the same window lengths and spacing. A share counts only if it is above the re-paired bar and above the largest share the noise pair reaches, because chance alone gave up to 0.10 (P2-F52).
+- **The re-paired bar shifts the whole Y record by one offset**, rather than drawing a separate Y window for each X window, so that overlapping neighbouring windows stay together.
+
 ## 13 December 2026 — nb10
 
 - **A pair is scored by the distance test only if it has at least 10 windows that do not overlap.** The monthly ice pairs had about 5 to 8 and could not be judged (P2-F48).

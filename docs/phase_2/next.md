@@ -1,6 +1,6 @@
 # Next question
 
-**nb11 (proposed after nb10, Arc B with Arc A):** how much of each shape belongs to the event, as a number, and does it depend on the scale it is seen at? Event share = 1 − matched / re-paired fingerprint distance for the four pairs that pass nb10 (replicate, lab temperature → humidity, buoy wind → waves, buoy pressure → waves), across a sweep of window lengths, with each of the 6 features scored on its own. Uses cached data.
+**nb12 (proposed after nb11, Arc C):** can the event share be predicted before it is measured? New pairs from the cached buoy record (wind → gust, air temperature → dew point, air temperature → water temperature, wind → pressure): write each pair's expected share band from how directly one receptor responds to the other, at its own timescale, then measure with nb11's method and a noise pair alongside. Uses cached data.
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 
