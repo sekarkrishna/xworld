@@ -4,6 +4,14 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb05
+
+- **Arc B tests a mapping between receptors, not identical shapes**, following Krishna's reframing: receptors are equivalent if a simple mapping links them reproducibly. The charter's pass mark is not changed yet.
+- **Each pair is lined up at the delay physics expects**, and the delay search stays within ±3 times that delay (at least ±3 steps), never across the whole record.
+- **The mapping has four parameters**: delay, exponential spread, gain (which can be negative) and offset. It is fitted on the first half of a record and tested on the second.
+- **The mismatched-time baseline keeps the calendar** (whole years, whole days), because a shared calendar alone can make a mapping fit (P2-F24).
+- **Receptor stability is checked before a failed mapping is counted**, because a drifting sensor breaks the mapping (P2-F23).
+
 ## 12 December 2026 — nb04
 
 - **Arc B starts at nb04**, earlier than the charter's planned nb09, because Arc A has settled what it can with the current classifier (P2-F8, P2-F9, P2-F14, P2-F15).
