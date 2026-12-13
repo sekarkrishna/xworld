@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 13 December 2026 — nb10
+
+- **A pair is scored by the distance test only if it has at least 10 windows that do not overlap.** The monthly ice pairs had about 5 to 8 and could not be judged (P2-F48).
+- **Series with a strong yearly cycle are tested on anomalies** (each calendar month's average removed), because otherwise every window is mostly the same cycle.
+- **Re-pairings keep the calendar** for the distance test too: whole days for the lab, whole years for ice, at least 10 days for the buoy.
+
 ## 13 December 2026 — nb09
 
 - **Arc B shape tests use the fingerprint distance between matched windows** (6 features, standardized with the vocabulary's scaler) against windows re-paired at other times, as the main measure. Family agreement stays as a coarse check, because with few windows it cannot separate matched from re-paired (P2-F42).

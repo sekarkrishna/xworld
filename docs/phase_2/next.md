@@ -1,6 +1,6 @@
 # Next question
 
-**nb10 (proposed after nb09, Arc B):** does the fingerprint-distance test (P2-F41) separate same-event pairs from different-event pairs across nb04's pairs? Matched against re-paired distance, at each pair's expected delay, for Arctic ice extent and volume, the lab pairs (first halves only, before the sensors drifted), and the Arctic against Antarctic control, with re-pairings that keep the calendar. Uses cached data.
+**nb11 (proposed after nb10, Arc B with Arc A):** how much of each shape belongs to the event, as a number, and does it depend on the scale it is seen at? Event share = 1 − matched / re-paired fingerprint distance for the four pairs that pass nb10 (replicate, lab temperature → humidity, buoy wind → waves, buoy pressure → waves), across a sweep of window lengths, with each of the 6 features scored on its own. Uses cached data.
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 
