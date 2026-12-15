@@ -1,6 +1,6 @@
 # Next question
 
-**nb14 (proposed after nb13, Arc B with C):** does the gap between the two receptors' timescales predict whether the event share fades with window length (P2-F60)? Classify new pairs (lab temperature → humidity at other sensors, other buoy pairs) as holding or fading from their τ ratio alone, write it down, then sweep window lengths as in nb13. Adds held-out predictions toward the charter's 85% mark. Uses cached data.
+**nb15 (proposed after nb14, Arc C):** does the combined rule (same-kind receptors hold; for different-kind receptors a τ ratio of 1.5 or more fades, 1.26 or less holds) predict hold or fade on pairs it was not built from (P2-F64)? Call each pair from class and τ alone before measuring, using the lab sensors not used yet. Last held-out check toward the charter's 85% mark (18 of 23 so far). Uses cached data.
 
 **After that:** the Phase 2 write-up. The collapse test is decided (refuted, P2-F58).
 
