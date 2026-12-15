@@ -1,6 +1,6 @@
 # Next question
 
-**nb12 (proposed after nb11, Arc C):** can the event share be predicted before it is measured? New pairs from the cached buoy record (wind → gust, air temperature → dew point, air temperature → water temperature, wind → pressure): write each pair's expected share band from how directly one receptor responds to the other, at its own timescale, then measure with nb11's method and a noise pair alongside. Uses cached data.
+**nb13 (proposed after nb12, Arc A with B):** does the event share collapse onto one curve when the window is measured in each event's own timescale? Measure each pair's timescale from its first receptor (lag where autocorrelation falls to 1/e), sweep window lengths, and test whether share against window length in those units lies on one curve for all pairs. Decides the charter's collapse test. Uses cached data.
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 
