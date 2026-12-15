@@ -6,7 +6,9 @@ Phase 2 starts fresh after the Phase 1 archive (notebooks 01–52). Notebooks ar
 
 ## Aims and open questions
 
-Agreed 12 December 2026. Every Phase 2 notebook should say which arc it serves.
+Agreed 12 December 2026. Arc D and the rule below were added on 15 December 2026.
+
+**Every exploration in Phase 2 has to lead back to Phase 1's 8 shape classes.** Every notebook says which arc it serves and how its result bears on the classes.
 
 ### Objective
 
@@ -34,6 +36,17 @@ The lightning and thunder question.
 
 - Pre-register the predicted class for held-out series from new domains, using only structure, window and receptor.
 - Then measure and score the predictions.
+
+### Arc D: back to the 8 classes (after Arcs A to C)
+
+The taxonomy is where XWorld started, and Phase 2 closes by returning to it.
+
+- The 8 classes from Phase 1: burst, oscillator, declining oscillator, seasonal, trend, integrated trend, declining monotonic and irregular oscillator.
+- For each class, take real series that Phase 1 placed in it and read the same event through a different instrument at matched windows, using what Arcs A to C learned about the receptor and the window.
+- **Test:** which classes survive a change of instrument? Those belong to the event. Those that change come from the receptor.
+- **Result:** the taxonomy split into what the event owns and what the receptor adds.
+
+*Proposed pass mark, for Krishna to adjust:* each class is tested on at least 2 real paired series. A class counts as the event's if it keeps its class (or at least its family) in most of its pairs, and as the receptor's if it changes in most. A class without enough pairs is reported as untested, with the reason. Arc D is done when every class has one of these three verdicts.
 
 ### When Phase 2 is over
 
