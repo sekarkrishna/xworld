@@ -1,6 +1,8 @@
 # Next question
 
-**nb13 (proposed after nb12, Arc A with B):** does the event share collapse onto one curve when the window is measured in each event's own timescale? Measure each pair's timescale from its first receptor (lag where autocorrelation falls to 1/e), sweep window lengths, and test whether share against window length in those units lies on one curve for all pairs. Decides the charter's collapse test. Uses cached data.
+**nb14 (proposed after nb13, Arc B with C):** does the gap between the two receptors' timescales predict whether the event share fades with window length (P2-F60)? Classify new pairs (lab temperature → humidity at other sensors, other buoy pairs) as holding or fading from their τ ratio alone, write it down, then sweep window lengths as in nb13. Adds held-out predictions toward the charter's 85% mark. Uses cached data.
+
+**After that:** the Phase 2 write-up. The collapse test is decided (refuted, P2-F58).
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 

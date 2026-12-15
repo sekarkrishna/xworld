@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 15 December 2026 — nb13
+
+- **Lab window starts sit on a grid whose step divides one day** (144 steps), so whole-day re-pairings exist at every window length. With starts placed freely, four lengths had no usable re-pairings.
+- **Buoy windows longer than about two weeks are tested on anomalies** (each calendar month's average removed), because at a month long the shared season brings back a share the event doesn't explain (P2-F61).
+- **The collapse test is decided as refuted** for the event share (P2-F58): it is not repeated in later notebooks.
+
 ## 15 December 2026 — nb12
 
 - **Receptor pairs are classed before measuring** (A same kind, B two instruments on one process, C indirect, D driven by something else), each with a share band. Ten pairs met their band at 80% (P2-F53).
