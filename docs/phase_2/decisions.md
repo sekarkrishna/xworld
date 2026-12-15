@@ -4,6 +4,12 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 15 December 2026 — nb12
+
+- **Receptor pairs are classed before measuring** (A same kind, B two instruments on one process, C indirect, D driven by something else), each with a share band. Ten pairs met their band at 80% (P2-F53).
+- **A share counts as part of the event only if it is above the bar, above the noise floor and at least 0.10**, because a receptor with a strong regular cycle can clear the bar with a share of 0.02 (P2-F56).
+- **Delays are found on the first half of the record** by cross-correlation within a fixed search range, after any sign flip set by physics.
+
 ## 13 December 2026 — nb11
 
 - **Event share = 1 − matched / re-paired median fingerprint distance** is the measure of how much of a shape belongs to the event (P2-F49).
