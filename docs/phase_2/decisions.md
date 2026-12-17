@@ -4,6 +4,11 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 17 December 2026 — nb17
+
+- **The noise test is measured against the reader's own points:** white noise, and red noise with a correlation time of half a reader point (half a block for block means, half a raw sample for stretching), must both read irregular_osc at least 90% of the time at each length read. The fixed AR(1) 0.9 test at the raw sampling is reported only where the record is long enough for that noise to be shorter than one block. Since nb03 the fixed test ran on 2000 raw points, where it was already shorter than a block (P2-F72).
+- **No class is read from fewer than 64 raw points**, by any reader. Every reader tried fails the noise test below that (P2-F72), as nb02 found for simulations.
+
 ## 15 December 2026 — nb16
 
 - **An Arc D class verdict counts only from a fixed reader** that passes the noise test at the window lengths used and reads Phase 1's anchor series as Phase 1 labelled them (COVID first waves burst, Arctic ice declining_osc, temperature irregular_osc, sea level integrated_trend, CO2's cycle seasonal). The reader is chosen on the first instrument only. nb16's verdicts, from Phase 1's stretch-to-64 reading, are provisional (P2-F69).
