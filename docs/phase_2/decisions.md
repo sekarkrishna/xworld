@@ -4,6 +4,11 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 15 December 2026 — nb16
+
+- **An Arc D class verdict counts only from a fixed reader** that passes the noise test at the window lengths used and reads Phase 1's anchor series as Phase 1 labelled them (COVID first waves burst, Arctic ice declining_osc, temperature irregular_osc, sea level integrated_trend, CO2's cycle seasonal). The reader is chosen on the first instrument only. nb16's verdicts, from Phase 1's stretch-to-64 reading, are provisional (P2-F69).
+- **A lag search that stops at its edge is reported**, with a fixed-lag check beside it.
+
 ## 15 December 2026 — nb13
 
 - **Lab window starts sit on a grid whose step divides one day** (144 steps), so whole-day re-pairings exist at every window length. With starts placed freely, four lengths had no usable re-pairings.
