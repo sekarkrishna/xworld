@@ -1,6 +1,6 @@
 # Next question
 
-**nb17 (proposed after nb16, Arc D):** fix the reader before more Arc D pairs. Find one way of reading a window (its length in the series' own time, block means or stretching to 64 points, removing the yearly cycle) that passes the noise test at the lengths used and gives Phase 1's labels for its anchor series: COVID first waves burst, Arctic ice declining_osc, temperature irregular_osc, sea level integrated_trend, CO2's cycle seasonal. Choose it on the first instrument only, then run nb16's pairs again through it. nb16 found that Phase 1's own reading fails the noise test for short windows and mostly does not give back Phase 1's labels (P2-F69), so its class verdicts are provisional (P2-F68, P2-F70).
+**nb18 (proposed after nb17, Arc D):** decide what "the class" means for Arc D. Either (1) the class is what the 8-generator vocabulary reads with a noise-passing reader (64 raw points or more), and Arc D adds pairs for the classes with few units; or (2) the vocabulary is changed so it can read Phase 1's labels (for example, read each window in its own cycle count so ice can read declining_osc), at the risk of fitting the classes to the anchors. nb17 found that no reader gives back most of Phase 1's labels (P2-F71), because Phase 1 placed ice and sea level with other frames.
 
 **Side question:** why do some same-kind temperature sensors lose the shared shape at longer windows (P2-F66)?
 
