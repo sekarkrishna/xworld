@@ -1,6 +1,6 @@
 # Next question
 
-**nb18 (proposed after nb17, Arc D):** decide what "the class" means for Arc D. Either (1) the class is what the 8-generator vocabulary reads with a noise-passing reader (64 raw points or more), and Arc D adds pairs for the classes with few units; or (2) the vocabulary is changed so it can read Phase 1's labels (for example, read each window in its own cycle count so ice can read declining_osc), at the risk of fitting the classes to the anchors. nb17 found that no reader gives back most of Phase 1's labels (P2-F71), because Phase 1 placed ice and sea level with other frames.
+**nb19 (proposed after nb18, Arc D):** for pairs that measure a different quantity, is the change of class reproducible? nb18 found that a second instrument of a different quantity keeps no class at class level (P2-F75). Learn, from half of the units, which class the second instrument gives for each class of the first (for example, lab temperature oscillator → humidity burst), and predict the second instrument's class on the other half before reading it. If those predictions beat the re-paired rate, the class is not kept but its change is: the reproducible equivalence asked about in nb05. The answer is a class-to-class map over the 8 classes.
 
 **Side question:** why do some same-kind temperature sensors lose the shared shape at longer windows (P2-F66)?
 
@@ -8,7 +8,7 @@
 
 **Needs new data:** a receptor where the swell is made (an offshore buoy upstream) to test P2-F38 directly; and whether the mapping carries across places (another buoy's year; Antarctic ice volume).
 
-**Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) and the data above need their download hosts allowed. For Arc D: seasonal needs a second CO2 station (gml.noaa.gov), oscillator needs F10.7 or a second sunspot record (services.swpc.noaa.gov or www.sidc.be), and irregular_osc's ENSO pair needs www.cpc.ncep.noaa.gov or psl.noaa.gov.
+**Waiting on access:** the planned pairs (sunspots and F10.7, ONI and SOI, discharge and gauge height) and the data above need their download hosts allowed. For Arc D: oscillator would gain a different-quantity solar pair from F10.7 (services.swpc.noaa.gov), and irregular_osc's ENSO pair needs www.cpc.ncep.noaa.gov or psl.noaa.gov. nb18 found a second CO2 record and a second sunspot record on GitHub mirrors.
 
 ## Carried over from the end of Phase 1
 
