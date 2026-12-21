@@ -4,6 +4,11 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 20 December 2026 — nb18
+
+- **For Arc D, the class is what the 8-generator vocabulary reads** through nb17's reader (stretch to 64 points, 11 features, at least 64 raw points). Phase 1's labels that came from other frames (Chronos, clustering) are history, not targets. Krishna chose this over changing the vocabulary to fit Phase 1's labels.
+- **Arc D verdicts are reported separately for a second instrument of the same quantity and of a different quantity**, because the two give different answers (P2-F75).
+
 ## 17 December 2026 — nb17
 
 - **The noise test is measured against the reader's own points:** white noise, and red noise with a correlation time of half a reader point (half a block for block means, half a raw sample for stretching), must both read irregular_osc at least 90% of the time at each length read. The fixed AR(1) 0.9 test at the raw sampling is reported only where the record is long enough for that noise to be shorter than one block. Since nb03 the fixed test ran on 2000 raw points, where it was already shorter than a block (P2-F72).
