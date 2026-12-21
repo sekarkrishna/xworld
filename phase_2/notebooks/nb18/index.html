@@ -1,0 +1,3188 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Cross-domain time series shape clustering — does a glacier melting and a turtle breathing share the same numerical signature?">
+      
+      
+      
+      
+        <link rel="prev" href="../../findings/">
+      
+      
+        <link rel="next" href="../nb17/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>With more pairs, which of the 8 classes survive a change of instrument? - XWorld Research Log</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#nb18-with-more-pairs-which-of-the-8-classes-survive-a-change-of-instrument" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="XWorld Research Log" class="md-header__button md-logo" aria-label="XWorld Research Log" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            XWorld Research Log
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              With more pairs, which of the 8 classes survive a change of instrument?
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/sekarkrishna/xworld" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+  Phase 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../phase_1_about/" class="md-tabs__link">
+          
+  
+  
+  Phase 1 (archive)
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="XWorld Research Log" class="md-nav__button md-logo" aria-label="XWorld Research Log" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    XWorld Research Log
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/sekarkrishna/xworld" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Phase 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../next/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Next question
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../findings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notebooks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Notebooks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb18 — With more pairs, which of the 8 classes survive a change of instrument?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb18 — With more pairs, which of the 8 classes survive a change of instrument?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pairs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pairs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules-set-before-running" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rules (set before running)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#predictions-written-before-measuring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Predictions (written before measuring)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changes-during-the-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes during the run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Results
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#findings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Findings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Findings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#p2-f74-with-enough-pairs-every-class-gets-a-verdict-declining_monotonic-is-the-events-burst-oscillator-and-integrated_trend-keep-only-their-family-trend-seasonal-irregular_osc-and-declining_osc-are-the-receptors-mixed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F74 — With enough pairs every class gets a verdict: declining_monotonic is the event's; burst, oscillator and integrated_trend keep only their family; trend, seasonal, irregular_osc and declining_osc are the receptor's — mixed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p2-f75-whether-a-class-survives-depends-mostly-on-whether-the-second-instrument-measures-the-same-quantity-five-classes-survive-a-second-instrument-of-the-same-quantity-none-survives-a-different-quantity-at-class-level-confirmed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F75 — Whether a class survives depends mostly on whether the second instrument measures the same quantity: five classes survive a second instrument of the same quantity, none survives a different quantity at class level — confirmed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p2-f76-long-records-that-read-one-class-everywhere-agree-between-instruments-only-at-the-re-paired-level-and-the-vocabulary-reads-the-sunspot-cycle-at-20-years-as-irregular_osc-confirmed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F76 — Long records that read one class everywhere agree between instruments only at the re-paired level, and the vocabulary reads the sunspot cycle at 20 years as irregular_osc — confirmed
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-it-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb17 — Which way of reading a window passes the noise test and gives back Phase 1's classes?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb16 — Do the 8 classes survive a change of instrument?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb15 — Does the combined rule predict hold or fade on sensors it was not built from?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb14 — Does the gap between the receptors' timescales predict fading?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb13 — Does the event share collapse in each event's own timescale?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb12 — Predicting the event share before measuring it
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb11 — How much of a shape belongs to the event
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb10 — The fingerprint distance test on every receptor pair
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb09 — Wind and wave shapes within each sea state
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb08 — Is the missing half swell from elsewhere?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb07 — Does a second receptor add anything?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb06 — A nonlinear mapping from pressure to waves
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb05 — A reproducible mapping between receptors
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb04 — Same event, different receptors
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb03 — Real cycles through the window sweep
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb02 — Is the far field the receptor's?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb01 — Window sweep on synthetic systems
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 1 (archive)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Phase 1 (archive)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1_about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About this archive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 1 home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/PAPER/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/FINDINGS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/MILESTONES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milestones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/EXPERIMENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Experiments
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/DECISIONS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sessions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sessions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_04MAY2026_nb52/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 May 2026 (nb52)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_03MAY2026_nb51/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 May 2026 (nb51)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_03MAY2026_nb50/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 May 2026 (nb50)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_02MAY2026_nb49/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 May 2026 (nb49)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_02MAY2026_nb48/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 May 2026 (nb48)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb47/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb47)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb46/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb46)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb44_nb45/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb44_nb45)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb43/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb43)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb42/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb42)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb41/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb41)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_29APR2026_nb40/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 Apr 2026 (nb40)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_29APR2026_nb39/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 Apr 2026 (nb39)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb38/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb38)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb37/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb37)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb36/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb36)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb35/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb35)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb34/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb34)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb33/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb33)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_25APR2026_nb32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 Apr 2026 (nb32)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_25APR2026_nb29-31/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 Apr 2026 (nb29-31)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb28)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb27)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb26)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb25)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb24)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb23)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb22)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30MAR2026_nb20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Mar 2026 (nb20)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_28MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    28 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_24MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="nb18-with-more-pairs-which-of-the-8-classes-survive-a-change-of-instrument">nb18 — With more pairs, which of the 8 classes survive a change of instrument?</h1>
+<p><strong>Arc:</strong> D (back to the 8 classes).</p>
+<h2 id="question">Question</h2>
+<p>nb17 left Arc D with a choice about what "the class" means, and Krishna chose the first way: <strong>the class is what the 8-generator vocabulary reads</strong>, through the reader chosen in nb17 (stretch to 64 points, 11 features), from 64 raw points upward. Phase 1's labels from other frames (Chronos, clustering) become history, not targets. The 8 classes and their generators stay exactly as defined.</p>
+<p>nb17's verdicts rested on too few units for most classes: declining_osc had none, declining_monotonic one, seasonal three, irregular_osc five, integrated_trend six. nb18 adds pairs, one event seen by two instruments, so that each class can get a verdict: <strong>the event's</strong> (a second instrument keeps the class), <strong>the event's at family level</strong>, or <strong>the receptor's</strong>.</p>
+<h2 id="pairs">Pairs</h2>
+<p>Kept from nb17: COVID cases and deaths (43 countries readable), Arctic extent and volume, GISTEMP and NOAA monthly, and the altimeter overlaps.</p>
+<p>Added, grouped by whether the second instrument measures the <strong>same quantity</strong> or a <strong>different quantity</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Pair</th>
+<th>Kind</th>
+<th>Units</th>
+<th>Window</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CO2, Mauna Loa and the global marine mean, monthly values with the seasonal cycle</td>
+<td>same quantity</td>
+<td>1</td>
+<td>120 months, step 12</td>
+<td>NOAA, mirrored on GitHub (datasets/co2-ppm)</td>
+</tr>
+<tr>
+<td>CO2, Mauna Loa and the global marine mean, deseasonalised trend</td>
+<td>same quantity</td>
+<td>1</td>
+<td>120 months, step 12</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Sunspot number, version 2 (cache) and version 1 (recounted before 2015)</td>
+<td>same quantity</td>
+<td>1</td>
+<td>240 months, step 60</td>
+<td>Phase 1 cache; R datasets on GitHub</td>
+</tr>
+<tr>
+<td>Oil price, Brent and WTI, daily</td>
+<td>same quantity</td>
+<td>1</td>
+<td>252 trading days, step 63</td>
+<td>datasets/oil-prices on GitHub</td>
+</tr>
+<tr>
+<td>Lab temperature, neighbouring motes</td>
+<td>same quantity</td>
+<td>12</td>
+<td>1 day (144 steps of 10 min), step 1 day</td>
+<td>Intel lab, Phase 1 cache</td>
+</tr>
+<tr>
+<td>Lab humidity, neighbouring motes</td>
+<td>same quantity</td>
+<td>12</td>
+<td>1 day, step 1 day</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Lab temperature → humidity, same mote</td>
+<td>different quantity</td>
+<td>34</td>
+<td>1 day, step 1 day</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Buoy 44025, air → water temperature</td>
+<td>different quantity</td>
+<td>1</td>
+<td>1 week (168 h), step 1 week</td>
+<td>Phase 1 cache</td>
+</tr>
+<tr>
+<td>Buoy 44025, pressure → wave height</td>
+<td>different quantity</td>
+<td>1</td>
+<td>1 week, step 1 week</td>
+<td>same</td>
+</tr>
+<tr>
+<td>Buoy 44025, wind speed → wave height</td>
+<td>different quantity</td>
+<td>1</td>
+<td>1 week, step 1 week</td>
+<td>same</td>
+</tr>
+</tbody>
+</table>
+<p>COVID cases → deaths and Arctic extent → volume count as different quantity; GISTEMP and NOAA and the altimeters as same quantity.</p>
+<p>The lab pairs are the ones used in nb14 and nb15 (first half of the record, P2-F23), so they are not held out; nb18 asks a different question of them (the class, not the shared share). Sunspot versions 1 and 2 are the same counts reduced in two ways, like GISTEMP and NOAA, so they are the weakest kind of second instrument.</p>
+<h2 id="rules-set-before-running">Rules (set before running)</h2>
+<ul>
+<li><strong>Reader:</strong> stretch to 64 points, 11 features, from nb17, unchanged. Windows shorter than 64 raw points are not read.</li>
+<li><strong>Recorded:</strong> a window is used only if at least 95% of its points are recorded in both instruments (lab, buoy); gaps are filled by interpolation for reading.</li>
+<li><strong>Sign:</strong> where the two instruments are negatively correlated over the whole shared record, the second is turned over before reading (as nb13 to nb15 did for temperature → humidity).</li>
+<li><strong>Lag:</strong> none for the lab and for same-quantity pairs. For the buoy pairs, the lag with the highest correlation (after any turn) within ±24 hours over the whole record. COVID and ice as in nb17.</li>
+<li><strong>Units and re-pairing:</strong> a unit is one instrument pair (one country for COVID, one overlap for the altimeters). Re-pairing is with other units for COVID and the altimeters, as before, and with the same pair's second instrument at times that do not overlap the window for every other pair.</li>
+<li><strong>Verdicts:</strong> as in nb16 and nb17. A unit keeps class C if the second instrument gives C in more than half of the windows where the first gives C. A class needs at least 2 units. It is <strong>the event's</strong> if most units keep it and the share keeping it is above the re-paired rate; <strong>the event's at family level</strong> if that holds for the family; otherwise <strong>the receptor's</strong>.</li>
+<li>The verdict table is also given separately for same-quantity and different-quantity pairs.</li>
+</ul>
+<p>Before writing this page, the new files were downloaded and their columns and lengths checked. No window of the new pairs has been read.</p>
+<h2 id="predictions-written-before-measuring">Predictions (written before measuring)</h2>
+<ol>
+<li><strong>Coverage:</strong> at least 6 of the 8 classes have 2 or more units.</li>
+<li><strong>Same quantity keeps the class more than different quantity:</strong> pooled over windows, matched windows get the same class at least 15 points more often in same-quantity pairs than in different-quantity pairs.</li>
+<li><strong>First-order shape is the event's, cycles are not (P2-F67 through the fixed reader):</strong> trend and declining_monotonic both get the event's or the event's at family level, and oscillator gets the receptor's.</li>
+<li><strong>Sunspot versions 1 and 2 give the same class in at least 80% of windows.</strong></li>
+<li><strong>CO2 at Mauna Loa and the global mean give the same class in at least 80% of windows</strong> (monthly values with the seasonal cycle).</li>
+<li><strong>At least 2 classes are the event's</strong> at the full class level.</li>
+</ol>
+<h2 id="changes-during-the-run">Changes during the run</h2>
+<p>None to the reader, the rules or the scoring. One planned pair has no windows: buoy 44025 recorded no air temperature in the cached 2023 file, so <strong>air → water temperature</strong> has nothing to read and is left out. After the first run the figure's labels were shortened so they do not overlap; nothing else changed.</p>
+<h2 id="results">Results</h2>
+<p>Every window of every pair was readable: all are 64 points or longer, and the reader passes the noise test at each length. 1,134 window pairs in 13 groups.</p>
+<p><strong>By pair group</strong> (share of windows where both instruments give the same class):</p>
+<table>
+<thead>
+<tr>
+<th>Pair group</th>
+<th>Kind</th>
+<th>Units</th>
+<th>Windows</th>
+<th>Same class, matched</th>
+<th>Re-paired</th>
+<th>Same family, matched</th>
+<th>Re-paired</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GISTEMP and NOAA</td>
+<td>same</td>
+<td>1</td>
+<td>26</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>CO2, Mauna Loa and global, monthly</td>
+<td>same</td>
+<td>1</td>
+<td>38</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Sunspot number, v2 and v1</td>
+<td>same</td>
+<td>1</td>
+<td>44</td>
+<td>98%</td>
+<td>73%</td>
+<td>98%</td>
+<td>73%</td>
+</tr>
+<tr>
+<td>CO2, Mauna Loa and global, trend</td>
+<td>same</td>
+<td>1</td>
+<td>38</td>
+<td>89%</td>
+<td>51%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Lab humidity, neighbours</td>
+<td>same</td>
+<td>12</td>
+<td>132</td>
+<td>80%</td>
+<td>23%</td>
+<td>86%</td>
+<td>46%</td>
+</tr>
+<tr>
+<td>Oil, Brent and WTI</td>
+<td>same</td>
+<td>1</td>
+<td>131</td>
+<td>73%</td>
+<td>18%</td>
+<td>78%</td>
+<td>38%</td>
+</tr>
+<tr>
+<td>Lab temperature, neighbours</td>
+<td>same</td>
+<td>12</td>
+<td>132</td>
+<td>70%</td>
+<td>47%</td>
+<td>76%</td>
+<td>58%</td>
+</tr>
+<tr>
+<td>Altimeter overlaps</td>
+<td>same</td>
+<td>3</td>
+<td>3</td>
+<td>2 of 3</td>
+<td>1 of 3</td>
+<td>2 of 3</td>
+<td>1 of 3</td>
+</tr>
+<tr>
+<td>Arctic extent and volume</td>
+<td>different</td>
+<td>1</td>
+<td>37</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>COVID cases and deaths</td>
+<td>different</td>
+<td>106</td>
+<td>106</td>
+<td>42%</td>
+<td>27%</td>
+<td>63%</td>
+<td>53%</td>
+</tr>
+<tr>
+<td>Lab temperature → humidity</td>
+<td>different</td>
+<td>34</td>
+<td>371</td>
+<td>37%</td>
+<td>26%</td>
+<td>57%</td>
+<td>49%</td>
+</tr>
+<tr>
+<td>Buoy pressure → wave height</td>
+<td>different</td>
+<td>1</td>
+<td>46</td>
+<td>24%</td>
+<td>19%</td>
+<td>33%</td>
+<td>30%</td>
+</tr>
+<tr>
+<td>Buoy wind speed → wave height</td>
+<td>different</td>
+<td>1</td>
+<td>30</td>
+<td>20%</td>
+<td>11%</td>
+<td>20%</td>
+<td>12%</td>
+</tr>
+</tbody>
+</table>
+<p>Pooled over windows: <strong>same quantity 80%</strong> same class (re-paired 43%), <strong>different quantity 40%</strong> (re-paired 29%).</p>
+<p>Four long records read one class in almost every window of both instruments: Arctic ice reads seasonal, GISTEMP and NOAA irregular_osc, CO2 monthly values trend (at 120 months the seasonal cycle is small beside the rise), and the sunspot record irregular_osc in 38 of 44 windows of 20 years, not oscillator. Their matched agreement is at or near the re-paired level.</p>
+<p><strong>Class verdicts, all pairs:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Class (first instrument's reading)</th>
+<th>Units</th>
+<th>Keep the class</th>
+<th>Re-paired</th>
+<th>Keep the family</th>
+<th>Re-paired</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>burst</td>
+<td>81</td>
+<td>49%</td>
+<td>22%</td>
+<td>68%</td>
+<td>54%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>oscillator</td>
+<td>97</td>
+<td>44%</td>
+<td>38%</td>
+<td>70%</td>
+<td>55%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>seasonal</td>
+<td>15</td>
+<td>13%</td>
+<td>63%</td>
+<td>13%</td>
+<td>63%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>trend</td>
+<td>64</td>
+<td>33%</td>
+<td>35%</td>
+<td>52%</td>
+<td>59%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>integrated_trend</td>
+<td>41</td>
+<td>37%</td>
+<td>24%</td>
+<td>76%</td>
+<td>55%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>irregular_osc</td>
+<td>31</td>
+<td>26%</td>
+<td>45%</td>
+<td>26%</td>
+<td>45%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>declining_osc</td>
+<td>4</td>
+<td>25%</td>
+<td>1%</td>
+<td>25%</td>
+<td>17%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>declining_monotonic</td>
+<td>17</td>
+<td>65%</td>
+<td>16%</td>
+<td>65%</td>
+<td>51%</td>
+<td><strong>event's</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Split by the kind of second instrument:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Same quantity: units, kept (re-paired)</th>
+<th>Verdict</th>
+<th>Different quantity: units, kept (re-paired), family kept (re-paired)</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>burst</td>
+<td>18, 56% (4%)</td>
+<td><strong>event's</strong></td>
+<td>63, 48% (29%), 67% (59%)</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>oscillator</td>
+<td>25, 92% (51%)</td>
+<td><strong>event's</strong></td>
+<td>72, 28% (32%), 62% (52%)</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>seasonal</td>
+<td>6, 17% (2%)</td>
+<td>receptor's</td>
+<td>9, 11% (75%), 11% (75%)</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>trend</td>
+<td>20, 60% (50%)</td>
+<td><strong>event's</strong></td>
+<td>44, 20% (12%), 39% (41%)</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>integrated_trend</td>
+<td>18, 61% (28%)</td>
+<td><strong>event's</strong></td>
+<td>23, 17% (13%), 74% (43%)</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>irregular_osc</td>
+<td>12, 58% (61%)</td>
+<td>receptor's</td>
+<td>19, 5% (2%), 5% (2%)</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>declining_osc</td>
+<td>2, 50% (1%)</td>
+<td>receptor's</td>
+<td>2, 0% (0%), 0% (28%)</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>declining_monotonic</td>
+<td>14, 79% (15%)</td>
+<td><strong>event's</strong></td>
+<td>3, 0% (22%), 0% (50%)</td>
+<td>receptor's</td>
+</tr>
+</tbody>
+</table>
+<p>With a different quantity, when the first instrument reads oscillator (mostly the lab's daily cycle), the second reads oscillator in 28% of units' windows, and otherwise mostly burst, declining_monotonic or integrated_trend.</p>
+<p><strong>Predictions:</strong></p>
+<ol>
+<li>At least 6 of 8 classes have 2 or more units — <strong>confirmed</strong> (all 8).</li>
+<li>Same quantity keeps the class at least 15 points more often — <strong>confirmed</strong> (80% against 40%, 41 points).</li>
+<li>Trend and declining_monotonic are the event's (at least at family level) and oscillator the receptor's — <strong>not confirmed</strong>: trend is the receptor's and oscillator is the event's at family level.</li>
+<li>Sunspot v1 and v2 give the same class in at least 80% of windows — <strong>confirmed</strong> (98%).</li>
+<li>CO2 at Mauna Loa and the global mean give the same class in at least 80% of windows — <strong>confirmed</strong> (100%), but every window of both reads trend, so the re-paired rate is also 100%.</li>
+<li>At least 2 classes are the event's at the full class level — <strong>not confirmed</strong> (1, declining_monotonic).</li>
+</ol>
+<p>4 of 6 confirmed.</p>
+<p><img alt="Left: share of windows where both instruments give the same class, matched and re-paired, for each pair group. Right: class verdicts over all pairs, units keeping the class and the family beside the re-paired rates" src="../../assets/nb18/more_pairs.png" /></p>
+<h2 id="findings">Findings</h2>
+<h3 id="p2-f74-with-enough-pairs-every-class-gets-a-verdict-declining_monotonic-is-the-events-burst-oscillator-and-integrated_trend-keep-only-their-family-trend-seasonal-irregular_osc-and-declining_osc-are-the-receptors-mixed">P2-F74 — With enough pairs every class gets a verdict: declining_monotonic is the event's; burst, oscillator and integrated_trend keep only their family; trend, seasonal, irregular_osc and declining_osc are the receptor's — mixed</h3>
+<p><strong>Prediction:</strong> all classes reach 2 units, first-order shape is the event's and oscillator is not, and at least 2 classes are the event's (predictions 1, 3, 6). <strong>Evidence:</strong> all 8 classes now have 2 or more units (4 to 97). Pooled over every pair, a second instrument keeps declining_monotonic in 65% of units (16% re-paired); burst, oscillator and integrated_trend keep their family above the re-paired rate (68%, 70%, 76% against 54%, 55%, 55%); trend, seasonal, irregular_osc and declining_osc do not keep even the family above it. P2-F67's split (first-order kept, cycles lost) does not come back through the fixed reader: trend is lost and the oscillator family is kept. <strong>What it means for the 8 classes:</strong> read by the vocabulary itself, only one class of the 8 is the event's whatever the second instrument; three more are the event's at family level. declining_osc rests on 4 units and is the thinnest verdict.</p>
+<h3 id="p2-f75-whether-a-class-survives-depends-mostly-on-whether-the-second-instrument-measures-the-same-quantity-five-classes-survive-a-second-instrument-of-the-same-quantity-none-survives-a-different-quantity-at-class-level-confirmed">P2-F75 — Whether a class survives depends mostly on whether the second instrument measures the same quantity: five classes survive a second instrument of the same quantity, none survives a different quantity at class level — confirmed</h3>
+<p><strong>Prediction:</strong> same-quantity pairs give the same class at least 15 points more often (prediction 2). <strong>Evidence:</strong> 80% of same-quantity windows get the same class from both instruments (43% re-paired), against 40% for different quantities (29% re-paired). Split by kind, burst, oscillator, trend, integrated_trend and declining_monotonic are the event's with a same-quantity second instrument (56% to 92% of units keep them). With a different quantity no class is kept at class level; burst, oscillator and integrated_trend are kept at family level. Seasonal, irregular_osc and declining_osc are lost either way. <strong>What it means for the 8 classes:</strong> "is this class the event's?" has two answers. Against a second instrument of the same quantity (another station, another hub, another mote), five of the 8 classes belong to the event. Against a different quantity (deaths for cases, humidity for temperature, waves for pressure) the class changes, and only the family of three survives. This is Krishna's y = 2x + p picture at the level of classes: across a change of quantity the shape is not kept, so the question becomes whether the change is reproducible.</p>
+<h3 id="p2-f76-long-records-that-read-one-class-everywhere-agree-between-instruments-only-at-the-re-paired-level-and-the-vocabulary-reads-the-sunspot-cycle-at-20-years-as-irregular_osc-confirmed">P2-F76 — Long records that read one class everywhere agree between instruments only at the re-paired level, and the vocabulary reads the sunspot cycle at 20 years as irregular_osc — confirmed</h3>
+<p><strong>Prediction:</strong> sunspot v1 and v2, and CO2 at two stations, agree in at least 80% of windows (predictions 4, 5). <strong>Evidence:</strong> sunspots agree in 98% of windows (73% re-paired) and CO2 monthly values in 100% (100% re-paired); GISTEMP and NOAA (100%) and Arctic extent and volume (100%) also agree only at the re-paired level. In those records every window of both instruments reads the same class: seasonal for ice, irregular_osc for temperature and sunspots, trend for CO2. <strong>What it means for the 8 classes:</strong> a record that is one class all the way through cannot show whether a second instrument keeps the class, because shifting it in time keeps the class too. The sunspot cycle, the one real cycle that Phase 1 called oscillator-like, reads irregular_osc over 20-year windows (two cycles), so oscillator's units here come from daily cycles in the lab and from COVID waves, not from the Sun.</p>
+<h2 id="what-it-changes">What it changes</h2>
+<ul>
+<li><strong>Arc D's class verdicts no longer rest on too few units.</strong> They are still provisional in one way: the reader does not give back Phase 1's labels (P2-F71), by the choice made for nb18.</li>
+<li><strong>Verdicts are reported by the kind of second instrument</strong> from now on (same quantity or different quantity), because the two give different answers (P2-F75).</li>
+</ul>
+<h2 id="next-question">Next question</h2>
+<p><strong>nb19:</strong> for pairs that measure a different quantity, is the change of class reproducible? Learn, from half of the units, which class the second instrument gives for each class of the first (for example, lab temperature oscillator → humidity burst), then predict the second instrument's class on the other half before reading it. If those predictions beat the re-paired rate, the class is not kept but its change is, which is the reproducible equivalence Krishna asked about. It leads back to the 8 classes as a class-to-class map.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="https://www.linkedin.com/in/sekarkrishna/" target="_blank">Krishnamoorthy Sankaran</a> &copy; 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

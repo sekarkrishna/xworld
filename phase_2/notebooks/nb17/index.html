@@ -1,0 +1,3172 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Cross-domain time series shape clustering — does a glacier melting and a turtle breathing share the same numerical signature?">
+      
+      
+      
+      
+        <link rel="prev" href="../nb18/">
+      
+      
+        <link rel="next" href="../nb16/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Which way of reading a window passes the noise test and gives back Phase 1's classes? - XWorld Research Log</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#nb17-which-way-of-reading-a-window-passes-the-noise-test-and-gives-back-phase-1s-classes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="XWorld Research Log" class="md-header__button md-logo" aria-label="XWorld Research Log" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            XWorld Research Log
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Which way of reading a window passes the noise test and gives back Phase 1's classes?
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/sekarkrishna/xworld" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+  Phase 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../phase_1_about/" class="md-tabs__link">
+          
+  
+  
+  Phase 1 (archive)
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="XWorld Research Log" class="md-nav__button md-logo" aria-label="XWorld Research Log" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    XWorld Research Log
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/sekarkrishna/xworld" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Phase 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../next/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Next question
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../findings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notebooks
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Notebooks
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb18 — With more pairs, which of the 8 classes survive a change of instrument?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb17 — Which way of reading a window passes the noise test and gives back Phase 1's classes?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb17 — Which way of reading a window passes the noise test and gives back Phase 1's classes?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#anchors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Anchors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#readers-compared" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Readers compared
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rules-for-choosing-set-before-running" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rules for choosing (set before running)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#then-nb16s-pairs-again" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Then: nb16's pairs again
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#predictions-written-before-measuring" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Predictions (written before measuring)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#changes-during-the-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes during the run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Results
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#findings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Findings
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Findings">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#p2-f71-no-reader-gives-back-most-of-phase-1s-labels-the-best-gives-4-of-11-and-ice-and-sea-level-are-never-read-as-phase-1-placed-them-mixed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F71 — No reader gives back most of Phase 1's labels: the best gives 4 of 11, and ice and sea level are never read as Phase 1 placed them — mixed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p2-f72-measured-against-the-readers-own-points-every-reader-passes-the-noise-test-from-64-raw-points-and-fails-below-confirmed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F72 — Measured against the reader's own points, every reader passes the noise test from 64 raw points and fails below — confirmed
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#p2-f73-through-the-chosen-reader-burst-keeps-only-its-family-between-cases-and-deaths-not-confirmed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        P2-F73 — Through the chosen reader, burst keeps only its family between cases and deaths — not confirmed
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-it-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#next-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next question
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb16 — Do the 8 classes survive a change of instrument?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb15 — Does the combined rule predict hold or fade on sensors it was not built from?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb14 — Does the gap between the receptors' timescales predict fading?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb13 — Does the event share collapse in each event's own timescale?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb12 — Predicting the event share before measuring it
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb11 — How much of a shape belongs to the event
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb10 — The fingerprint distance test on every receptor pair
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb09 — Wind and wave shapes within each sea state
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb08 — Is the missing half swell from elsewhere?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb07 — Does a second receptor add anything?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb06 — A nonlinear mapping from pressure to waves
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb05 — A reproducible mapping between receptors
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb04 — Same event, different receptors
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb03 — Real cycles through the window sweep
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb02 — Is the far field the receptor's?
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../nb01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nb01 — Window sweep on synthetic systems
+  
+
+    
+  </span>
+  
+  
+    
+  
+  
+    <span class="md-status md-status--complete"></span>
+  
+
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 1 (archive)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Phase 1 (archive)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1_about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About this archive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phase 1 home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/PAPER/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Paper
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/FINDINGS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Findings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/MILESTONES/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milestones
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/EXPERIMENTS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Experiments
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/DECISIONS/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_8" id="__nav_3_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sessions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Sessions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_04MAY2026_nb52/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4 May 2026 (nb52)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_03MAY2026_nb51/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 May 2026 (nb51)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_03MAY2026_nb50/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3 May 2026 (nb50)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_02MAY2026_nb49/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 May 2026 (nb49)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_02MAY2026_nb48/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2 May 2026 (nb48)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb47/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb47)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb46/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb46)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_01MAY2026_nb44_nb45/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1 May 2026 (nb44_nb45)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb43/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb43)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb42/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb42)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30APR2026_nb41/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Apr 2026 (nb41)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_29APR2026_nb40/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 Apr 2026 (nb40)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_29APR2026_nb39/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    29 Apr 2026 (nb39)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb38/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb38)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb37/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb37)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb36/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb36)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb35/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb35)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb34/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb34)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_26APR2026_nb33/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    26 Apr 2026 (nb33)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_25APR2026_nb32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 Apr 2026 (nb32)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_25APR2026_nb29-31/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    25 Apr 2026 (nb29-31)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb28/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb28)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb27/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb27)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb26/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb26)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb25/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb25)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb24)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb23)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026_nb22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026 (nb22)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_19APR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    19 Apr 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30MAR2026_nb20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Mar 2026 (nb20)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_30MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    30 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_28MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    28 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../phase_1/summary_24MAR2026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    24 Mar 2026
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="nb17-which-way-of-reading-a-window-passes-the-noise-test-and-gives-back-phase-1s-classes">nb17 — Which way of reading a window passes the noise test and gives back Phase 1's classes?</h1>
+<p><strong>Arc:</strong> D (back to the 8 classes).</p>
+<h2 id="question">Question</h2>
+<p>nb16 found that reading windows the way Phase 1 did (stretch or squeeze to 64 points) fails the noise test for short windows, and mostly does not give back Phase 1's labels (P2-F69). Arc D's verdicts need one fixed <strong>reader</strong>: a way of turning a window into a class that reads plain noise as noise and reads Phase 1's anchor series as Phase 1 labelled them. nb17 compares candidate readers on the anchors alone (the first instrument only), picks one by rules set here, and then runs nb16's pairs again through it.</p>
+<h2 id="anchors">Anchors</h2>
+<p>Phase 1's own examples for each class, read over Phase 1's windows, at the finest sampling in the cache:</p>
+<table>
+<thead>
+<tr>
+<th>Anchor</th>
+<th>Phase 1 class</th>
+<th>Phase 1 window</th>
+<th>Read here at</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COVID first waves</td>
+<td>burst</td>
+<td>start to first peak + 60 days</td>
+<td>daily, 30–180 points</td>
+</tr>
+<tr>
+<td>Arctic sea ice extent</td>
+<td>declining_osc</td>
+<td>120 months, step 12</td>
+<td>monthly, 120 points</td>
+</tr>
+<tr>
+<td>Antarctic sea ice extent</td>
+<td>declining_osc</td>
+<td>120 months, step 12</td>
+<td>monthly, 120 points</td>
+</tr>
+<tr>
+<td>CO2, seasonal part</td>
+<td>seasonal</td>
+<td>12 months</td>
+<td>monthly, 12 points</td>
+</tr>
+<tr>
+<td>CO2, deseasonalised</td>
+<td>integrated_trend</td>
+<td>120 months, step 12</td>
+<td>monthly, 120 points</td>
+</tr>
+<tr>
+<td>CH4, trend</td>
+<td>integrated_trend</td>
+<td>120 months, step 12</td>
+<td>monthly, 120 points</td>
+</tr>
+<tr>
+<td>Sea level</td>
+<td>integrated_trend</td>
+<td>120 points, step 12</td>
+<td>about 10-day, 120 points</td>
+</tr>
+<tr>
+<td>Glacier mass balance, cumulative</td>
+<td>declining_monotonic</td>
+<td>whole record</td>
+<td>yearly, 76 points</td>
+</tr>
+<tr>
+<td>Global temperature</td>
+<td>irregular_osc</td>
+<td>20 years, step 5</td>
+<td>monthly, 240 points (Phase 1 used yearly, 20)</td>
+</tr>
+<tr>
+<td>VIX</td>
+<td>irregular_osc</td>
+<td>24 months, step 3</td>
+<td>daily, about 500 points (Phase 1 used monthly, 24)</td>
+</tr>
+<tr>
+<td>ENSO</td>
+<td>irregular_osc</td>
+<td>36 months, step 6</td>
+<td>monthly MEI, 36 points (Phase 1 used ONI)</td>
+</tr>
+</tbody>
+</table>
+<p>Oscillator and trend have only synthetic anchors in Phase 1, so they are not in this list.</p>
+<h2 id="readers-compared">Readers compared</h2>
+<p>Two choices, four readers:</p>
+<ul>
+<li><strong>Reduction to 64 points:</strong> <em>stretch</em> (straight-line interpolation, as Phase 1 and nb16) or <em>block means</em> (the Phase 2 default, which needs at least 64 raw points).</li>
+<li><strong>Features:</strong> the <em>6</em> time-domain features used throughout Phase 2, or <em>11</em>: those 6 plus Phase 1's five spectral features (dominant frequency, spectral entropy, power in the low, middle and high bands). Phase 1 found that time-domain and spectral features each separate classes the other confuses (Phase 1 F13, F14). Both vocabularies are built from the same 8 generators.</li>
+</ul>
+<h2 id="rules-for-choosing-set-before-running">Rules for choosing (set before running)</h2>
+<ol>
+<li><strong>Noise test, relative to the reader's own points.</strong> A reader may read a window only at lengths where white noise and red noise with a correlation time of half a reader point (or half a raw sample, for stretching) both read irregular_osc at least 90% of the time. The fixed red-noise test used so far (AR(1) 0.9 at the raw sampling) is reported beside it. Why this change: in every notebook since nb03 the fixed test was run on 2000 raw points reduced to 64, so its red noise was already shorter than one reader point. Relative to the reader, this is the same test. nb16 showed that at short raw lengths the fixed test asks the reader to call smooth wandering "noise", which no reader of 64 points can do.</li>
+<li><strong>Recovery.</strong> An anchor is recovered if most of its windows read its Phase 1 class. Windows the reader cannot read (too few points, or a length where it fails the noise test) count as not recovered.</li>
+<li><strong>Choice.</strong> The reader that recovers the most anchors. On a tie, the one with fewer features, then block means.</li>
+</ol>
+<p>Before writing this page, the two 6-feature readers were tried on nine of the anchors (not CO2's seasonal part or ENSO), and the 6-feature vocabulary was tried with two and three times the cycles in its cycle classes. The results: Arctic and Antarctic ice read irregular_osc in every window under both 6-feature readers; sea level never read integrated_trend; COVID read burst in about half its waves; the glacier record read declining_monotonic; and with more cycles the vocabulary failed the noise test at every length. The 11-feature readers and the second instruments had not been run.</p>
+<h2 id="then-nb16s-pairs-again">Then: nb16's pairs again</h2>
+<p>nb16's pairs are read again through the chosen reader, at the finest sampling in the cache: COVID cases and deaths (deaths 0 to 28 days later, as before, with a fixed 14-day check), Arctic extent and volume (120 months, monthly), GISTEMP and NOAA (240 months, monthly), and the altimeter overlaps (each mission's own samples, the second interpolated to the first's times). Windows the reader cannot read are dropped and counted. Class verdicts follow nb16's rules.</p>
+<h2 id="predictions-written-before-measuring">Predictions (written before measuring)</h2>
+<ol>
+<li><strong>Spectral features help:</strong> the 11-feature block-means reader recovers more anchors than the 6-feature block-means reader.</li>
+<li><strong>Ice stays out of reach:</strong> no reader reads Arctic or Antarctic ice as declining_osc in most 120-month windows.</li>
+<li><strong>The chosen reader recovers at least 6 of the 11 anchors.</strong></li>
+<li><strong>Burst survives again:</strong> through the chosen reader, most countries whose cases read burst also read burst in deaths, above the re-paired rate.</li>
+<li><strong>Matched beats chance everywhere:</strong> for each pair group the reader can read, matched windows get the same class more often than re-paired windows.</li>
+</ol>
+<h2 id="changes-during-the-run">Changes during the run</h2>
+<p>None to the readers, the rules or the scoring. COVID first waves turned out to be 62 to 180 days long, not 30 to 180 as stated above, because every wave runs at least 60 days past its first peak; so all of them can be read by every reader.</p>
+<h2 id="results">Results</h2>
+<p><strong>Noise test</strong> (share read as irregular_osc; red noise with a correlation time of half a reader point):</p>
+<table>
+<thead>
+<tr>
+<th>Raw points</th>
+<th>Stretch, 6</th>
+<th>Stretch, 11</th>
+<th>Block means, 6</th>
+<th>Block means, 11</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12</td>
+<td>fails (7%, 5%)</td>
+<td>fails (0%)</td>
+<td>cannot read</td>
+<td>cannot read</td>
+</tr>
+<tr>
+<td>20</td>
+<td>fails (51%, 38%)</td>
+<td>fails (0%)</td>
+<td>cannot read</td>
+<td>cannot read</td>
+</tr>
+<tr>
+<td>36</td>
+<td>fails (86%, 75%)</td>
+<td>fails (1%, 3%)</td>
+<td>cannot read</td>
+<td>cannot read</td>
+</tr>
+<tr>
+<td>64 to 500</td>
+<td>passes</td>
+<td>passes</td>
+<td>passes</td>
+<td>passes</td>
+</tr>
+</tbody>
+</table>
+<p>Every reader passes from 64 raw points and fails at 36 or fewer. The fixed test (AR(1) 0.9 at the raw sampling) fails for every reader from 64 to 240 points (43% to 87%); at 500 points only the 11-feature stretch reader passes it (99%).</p>
+<p><strong>Anchors</strong> (share of windows read as Phase 1's class):</p>
+<table>
+<thead>
+<tr>
+<th>Anchor (Phase 1 class)</th>
+<th>Stretch, 6</th>
+<th>Stretch, 11</th>
+<th>Block, 6</th>
+<th>Block, 11</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COVID first waves (burst)</td>
+<td>49%</td>
+<td>47%</td>
+<td>48%</td>
+<td>46%</td>
+</tr>
+<tr>
+<td>Arctic ice (declining_osc)</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Antarctic ice (declining_osc)</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>CO2 seasonal part (seasonal)</td>
+<td>cannot read</td>
+<td>cannot read</td>
+<td>cannot read</td>
+<td>cannot read</td>
+</tr>
+<tr>
+<td>CO2 deseasonalised (integrated_trend)</td>
+<td>43%</td>
+<td>41%</td>
+<td>43%</td>
+<td>48%</td>
+</tr>
+<tr>
+<td>CH4 trend (integrated_trend)</td>
+<td>45%</td>
+<td><strong>58%</strong></td>
+<td>42%</td>
+<td><strong>58%</strong></td>
+</tr>
+<tr>
+<td>Sea level (integrated_trend)</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>Glacier mass, cumulative (declining_monotonic)</td>
+<td><strong>100%</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>100%</strong></td>
+</tr>
+<tr>
+<td>Global temperature (irregular_osc)</td>
+<td><strong>85%</strong></td>
+<td><strong>100%</strong></td>
+<td><strong>65%</strong></td>
+<td><strong>96%</strong></td>
+</tr>
+<tr>
+<td>VIX (irregular_osc)</td>
+<td>36%</td>
+<td><strong>75%</strong></td>
+<td>20%</td>
+<td>45%</td>
+</tr>
+<tr>
+<td>ENSO, MEI (irregular_osc)</td>
+<td>cannot read</td>
+<td>cannot read</td>
+<td>cannot read</td>
+<td>cannot read</td>
+</tr>
+<tr>
+<td><strong>Anchors recovered</strong></td>
+<td>2</td>
+<td><strong>4</strong></td>
+<td>2</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>The chosen reader is <strong>stretch, 11 features</strong> (4 anchors). Through it, Arctic and Antarctic ice read <strong>seasonal</strong> in every window, sea level reads irregular_osc or trend, and COVID first waves read burst (85), oscillator (48) or trend (21).</p>
+<p><strong>nb16's pairs through the chosen reader</strong> (all windows readable, 62 points or more):</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Same class, matched</th>
+<th>Re-paired</th>
+<th>Same family, matched</th>
+<th>Re-paired</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>COVID cases and deaths (106)</td>
+<td>42%</td>
+<td>27%</td>
+<td>63%</td>
+<td>53%</td>
+</tr>
+<tr>
+<td>Arctic extent and volume (37)</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>GISTEMP and NOAA, monthly (26)</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Altimeter overlaps (3)</td>
+<td>2 of 3</td>
+<td>1 of 3</td>
+<td>2 of 3</td>
+<td>1 of 3</td>
+</tr>
+</tbody>
+</table>
+<p>Ice reads seasonal and temperature reads irregular_osc in every window of both instruments, matched or not, so those two agreements carry no information.</p>
+<table>
+<thead>
+<tr>
+<th>Class (X's reading)</th>
+<th>Units</th>
+<th>Keep the class</th>
+<th>Re-paired</th>
+<th>Keep the family</th>
+<th>Re-paired</th>
+<th>Verdict (provisional)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>burst</td>
+<td>43</td>
+<td>49%</td>
+<td>35%</td>
+<td>72%</td>
+<td>60%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>oscillator</td>
+<td>37</td>
+<td>35%</td>
+<td>25%</td>
+<td>62%</td>
+<td>60%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>trend</td>
+<td>16</td>
+<td>50%</td>
+<td>24%</td>
+<td>56%</td>
+<td>32%</td>
+<td>event's at family level</td>
+</tr>
+<tr>
+<td>integrated_trend</td>
+<td>6</td>
+<td>17%</td>
+<td>7%</td>
+<td>50%</td>
+<td>32%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>seasonal</td>
+<td>3</td>
+<td>33%</td>
+<td>95%</td>
+<td>33%</td>
+<td>95%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>irregular_osc</td>
+<td>5</td>
+<td>80%</td>
+<td>90%</td>
+<td>80%</td>
+<td>90%</td>
+<td>receptor's</td>
+</tr>
+<tr>
+<td>declining_monotonic</td>
+<td>1</td>
+<td>0%</td>
+<td>1%</td>
+<td>0%</td>
+<td>32%</td>
+<td>untested</td>
+</tr>
+<tr>
+<td>declining_osc</td>
+<td>0</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>untested</td>
+</tr>
+</tbody>
+</table>
+<p>When cases read burst, deaths read burst in 21 of 43 countries, trend in 11 and oscillator in 10. With deaths fixed at 14 days, 19 of 43.</p>
+<p><strong>Predictions:</strong></p>
+<ol>
+<li>Spectral features help with block means — <strong>confirmed</strong> (3 anchors against 2).</li>
+<li>No reader reads ice as declining_osc — <strong>confirmed</strong> (0% for all four).</li>
+<li>The chosen reader recovers at least 6 of 11 anchors — <strong>not confirmed</strong> (4).</li>
+<li>Burst survives cases → deaths through the chosen reader — <strong>not confirmed</strong>: 21 of 43 (49%) is above the 35% re-paired rate but not most.</li>
+<li>Matched beats re-paired in every pair group — <strong>not confirmed</strong>: ice and temperature tie at 100%.</li>
+</ol>
+<p>2 of 5 confirmed.</p>
+<p><img alt="Left: share of each anchor's windows read as Phase 1's class, for the four readers. Right: nb16's pairs through the chosen reader, by the class the first instrument gives, units keeping the class and the family beside the re-paired rates" src="../../assets/nb17/reader.png" /></p>
+<h2 id="findings">Findings</h2>
+<h3 id="p2-f71-no-reader-gives-back-most-of-phase-1s-labels-the-best-gives-4-of-11-and-ice-and-sea-level-are-never-read-as-phase-1-placed-them-mixed">P2-F71 — No reader gives back most of Phase 1's labels: the best gives 4 of 11, and ice and sea level are never read as Phase 1 placed them — mixed</h3>
+<p><strong>Prediction:</strong> spectral features help, ice stays out of reach, and the chosen reader recovers at least 6 of 11 anchors (predictions 1 to 3). <strong>Evidence:</strong> the four readers recover 2, 4, 2 and 3 anchors. Glacier mass, global temperature, and with 11 features CH4 and VIX, come back. Arctic and Antarctic ice never read declining_osc (they read irregular_osc with 6 features and seasonal with 11), sea level never reads integrated_trend, and COVID first waves read burst just under half the time with every reader. CO2's seasonal part (12 months) and ENSO (36 months) are too short for any reader that passes the noise test. <strong>What it means for the 8 classes:</strong> Phase 1's labels for ice and sea level came from other frames, Chronos embeddings and clustering (Phase 1 F49, F58), not from the 8 generators that the Phase 2 vocabulary is built on. So "the class Phase 1 gave this series" and "the class the vocabulary reads" are two different things for about half the anchors. With the vocabulary as it is, Arc D cannot ask whether Phase 1's label survives a change of instrument for those series. It can still ask whether the vocabulary's own reading survives, as nb16 did.</p>
+<h3 id="p2-f72-measured-against-the-readers-own-points-every-reader-passes-the-noise-test-from-64-raw-points-and-fails-below-confirmed">P2-F72 — Measured against the reader's own points, every reader passes the noise test from 64 raw points and fails below — confirmed</h3>
+<p><strong>Evidence:</strong> white noise and red noise shorter than half a reader point read irregular_osc in at least 95% of series for all four readers from 64 to 500 raw points, and in at most 86% at 36 points or fewer. The fixed test (red noise with AR(1) 0.9 at the raw sampling) fails for every reader up to 240 points, and at 500 points passes only for one. Since nb03 it was run on 2000 points, where its red noise is shorter than one block, so it passed for that reason. <strong>What it means for the 8 classes:</strong> a class reading is safe from 64 raw points upward, whatever the reduction or feature set; below that, nothing reads noise as noise. This confirms nb02's rule (at least 64 points) for real series as well as simulations. Red noise that is smooth at the reader's own scale is not noise to any 64-point reader, so the fixed test should not be asked of short records.</p>
+<h3 id="p2-f73-through-the-chosen-reader-burst-keeps-only-its-family-between-cases-and-deaths-not-confirmed">P2-F73 — Through the chosen reader, burst keeps only its family between cases and deaths — not confirmed</h3>
+<p><strong>Prediction:</strong> burst survives cases → deaths, and matched windows beat re-paired windows in every pair group (predictions 4 and 5). <strong>Evidence:</strong> deaths keep burst in 21 of 43 countries (49%; 35% re-paired), and the second-order family in 72% (60% re-paired). Through the 6-feature stretch reader in nb16 the class was kept in 30 of 46 (P2-F68). Ice and temperature agree in every window, but so do their re-paired windows, because every window of those records reads the same class. <strong>What it means for the 8 classes:</strong> whether burst survives a change of instrument at the class level depends on the reader, so P2-F68's "burst is the event's" holds only at the family level for now. Second-order shape (a rise and a return) belongs to the epidemic; whether a second instrument calls it burst, oscillator or trend is partly the reader's choice.</p>
+<h2 id="what-it-changes">What it changes</h2>
+<ul>
+<li><strong>No reader meets both of nb16's conditions</strong>, so Arc D's class verdicts stay provisional (decision in nb16).</li>
+<li><strong>Decision:</strong> the noise test is measured against the reader's own points (white noise, and red noise with a correlation time of half a reader point), and no class is read from fewer than 64 raw points (P2-F72). The fixed AR(1) 0.9 test is reported only for records long enough to have it shorter than one block.</li>
+</ul>
+<h2 id="next-question">Next question</h2>
+<p>Arc D has to choose what "the class" means before it can go on. Two ways:</p>
+<ol>
+<li><strong>The class is what the 8-generator vocabulary reads</strong>, with a reader that passes the noise test (64 raw points or more). Phase 1's dataset labels from other frames become history, not targets. Arc D then asks whether the vocabulary's reading survives a change of instrument, with more pairs for the classes that have few units (declining_osc, declining_monotonic, seasonal, integrated_trend).</li>
+<li><strong>Change the vocabulary so it can read Phase 1's labels</strong>, for example by measuring cycles per window and reading each window in the series' own cycle count, so that ice can read declining_osc. This risks fitting the classes to the anchors.</li>
+</ol>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      <a href="https://www.linkedin.com/in/sekarkrishna/" target="_blank">Krishnamoorthy Sankaran</a> &copy; 2026
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "toc.integrate", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
