@@ -4,6 +4,11 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 21 December 2026 — nb19
+
+- **A class-to-class map is scored against the receptor's habit** (the training half's most common second class) as well as against keeping the class and against re-paired windows, because a map can beat keeping the class just by always calling the second instrument's most common class.
+- **A map is learned on one half of the units and scored on the other, then the halves swap**, so every window is called once by a map that never saw it; the split is redrawn 200 times to check it does not rest on one draw.
+
 ## 20 December 2026 — nb18
 
 - **For Arc D, the class is what the 8-generator vocabulary reads** through nb17's reader (stretch to 64 points, 11 features, at least 64 raw points). Phase 1's labels that came from other frames (Chronos, clustering) are history, not targets. Krishna chose this over changing the vocabulary to fit Phase 1's labels.

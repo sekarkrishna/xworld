@@ -1,6 +1,6 @@
 # Next question
 
-**nb19 (proposed after nb18, Arc D):** for pairs that measure a different quantity, is the change of class reproducible? nb18 found that a second instrument of a different quantity keeps no class at class level (P2-F75). Learn, from half of the units, which class the second instrument gives for each class of the first (for example, lab temperature oscillator → humidity burst), and predict the second instrument's class on the other half before reading it. If those predictions beat the re-paired rate, the class is not kept but its change is: the reproducible equivalence asked about in nb05. The answer is a class-to-class map over the 8 classes.
+**nb20 (proposed after nb19, Arc D):** do the lab's three class rules hold on days they were not learned from? nb19 found that across a change of quantity part of the class change repeats (P2-F77), and in the lab three changes hold in both halves of the motes (P2-F78): temperature trend → humidity burst, integrated_trend and irregular_osc → humidity rising, with burst and oscillator kept. Pre-register these as calls on the second half of the lab record, after checking receptor stability (battery voltage, P2-F23) and keeping only motes whose voltage stays in range. If they hold, they are held-out calls of the kind the charter counts. The answer is a tested class-to-class map over the 8 classes.
 
 **Side question:** why do some same-kind temperature sensors lose the shared shape at longer windows (P2-F66)?
 
