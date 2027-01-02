@@ -1,8 +1,8 @@
 # Next question
 
-**nb21 (proposed after nb20):** start the Phase 2 write-up. Arc D now has class verdicts (nb18), a class map (nb19) and a test of it on lab days never used (nb20): on clean days temperature → humidity keeps burst, oscillator and declining_monotonic (P2-F80), the three class changes are not confirmed (P2-F81), and a run-down battery removes the class link (P2-F82). With the collapse test decided (P2-F58), more than 5 paired datasets, and held-out calls scored below the charter's mark, the write-up gathers for each of the 8 classes what belongs to the event, the receptor and the scale.
+**nb22 (proposed after nb21):** start the Phase 2 write-up. nb21 answered the side question that came first: neighbouring temperature sensors fade through the daily cycle each one records (P2-F83), not through light differences, the battery or gaps (P2-F84, P2-F85). With the collapse test decided (P2-F58), more than 5 paired datasets, held-out calls scored below the charter's mark, and Arc D's verdicts, class map and lab tests (nb16 to nb21), the write-up gathers for each of the 8 classes what belongs to the event, the receptor and the scale.
 
-**Side question:** why do some same-kind temperature sensors lose the shared shape at longer windows (P2-F66)? Battery voltage is now a known cause of drift (P2-F82) and should be checked first.
+**Open from nb21:** why some neighbouring sensors record the daily cycle differently enough to fade and others do not (P2-F84); 33 → 34 fades even with the daily cycle removed.
 
 **Held-out calls** stand at 65 of 81 (80%) against the charter's 85%. The class calls of nb19 and nb20 are scored on their own pages (40% and 53% at class level) and are below the charter's mark for class calls.
 
