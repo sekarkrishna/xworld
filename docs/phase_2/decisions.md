@@ -4,6 +4,10 @@ Method choices made during Phase 2, newest first. Each entry: date, notebook, th
 
 The Phase 1 decisions are in the [Phase 1 archive](../phase_1/DECISIONS.md).
 
+## 1 January 2027 — nb20
+
+- **Lab days are used only while the mote's battery stays at or above 2.40 V** (10-minute medians, the whole day), because below it the class link between temperature and humidity falls to the noise pair's level (P2-F82). The second half of the lab record is readable on that condition.
+
 ## 21 December 2026 — nb19
 
 - **A class-to-class map is scored against the receptor's habit** (the training half's most common second class) as well as against keeping the class and against re-paired windows, because a map can beat keeping the class just by always calling the second instrument's most common class.
